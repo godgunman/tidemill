@@ -1,0 +1,12 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+ccxt>=4.0.0
+tabulate>=0.9.0
+
+# LLM Providers — install the ones you need:
+# anthropic>=0.39.0    # for --provider anthropic
+# openai>=1.0.0        # for --provider openai (also used by --provider ollama)
+
+# Claude Code (--provider claude-code) needs no pip package,
+# just install the CLI: https://docs.claude.com/en/docs/claude-code
